@@ -1,0 +1,366 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>NEXORA | Projects</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #08111f;
+    color: white;
+    line-height: 1.7;
+}
+
+nav {
+    background: #0c192b;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    color: #38bdf8;
+    font-size: 27px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+nav div:last-child {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: #38bdf8;
+}
+
+.hero {
+    min-height: 430px;
+    padding: 90px 8%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background:
+        radial-gradient(circle at 50% 20%, #164e78, transparent 50%),
+        linear-gradient(120deg, #08111f, #102b46);
+}
+
+.tag {
+    color: #38bdf8;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 52px;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #38bdf8;
+}
+
+.hero p {
+    max-width: 700px;
+    color: #b7c7d9;
+}
+
+section {
+    padding: 75px 8%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.section-description {
+    text-align: center;
+    color: #9caec3;
+    margin-bottom: 45px;
+}
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.project-card {
+    background: #112238;
+    border: 1px solid #223c58;
+    border-radius: 12px;
+    padding: 30px;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    border-color: #38bdf8;
+    box-shadow: 0 10px 30px #0ea5e933;
+}
+
+.project-icon {
+    font-size: 42px;
+    margin-bottom: 18px;
+}
+
+.project-card h3 {
+    color: #38bdf8;
+    margin-bottom: 12px;
+}
+
+.project-card p {
+    color: #a9b8c9;
+}
+
+.project-type {
+    display: inline-block;
+    margin-top: 18px;
+    color: #38bdf8;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+.vision {
+    background: #0d1b2d;
+    text-align: center;
+}
+
+.vision p {
+    max-width: 750px;
+    margin: auto;
+    color: #b7c7d9;
+}
+
+.buttons {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #0ea5e9;
+    color: #06111f;
+    padding: 14px 24px;
+    margin: 8px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #38bdf8;
+    transform: translateY(-3px);
+}
+
+.btn.secondary {
+    background: transparent;
+    color: #38bdf8;
+    border: 1px solid #38bdf8;
+}
+
+.btn.secondary:hover {
+    background: #38bdf8;
+    color: #06111f;
+}
+
+footer {
+    background: #050c16;
+    text-align: center;
+    padding: 30px;
+    color: #8294a9;
+    font-size: 13px;
+}
+
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+    }
+
+    nav div:last-child {
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">NEXORA.</div>
+
+    <div>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="projects.html" class="active">Projects</a>
+    </div>
+</nav>
+
+<main>
+
+    <div class="hero">
+        <div class="tag">OUR WORK AND IDEAS</div>
+
+        <h1>Discover Our <span>Projects.</span></h1>
+
+        <p>
+            Explore creative concepts, engineering ideas,
+            technological solutions and ambitious projects
+            that represent the NEXORA vision.
+        </p>
+
+        <div class="buttons">
+            <a href="services.html" class="btn">Explore Services →</a>
+            <a href="about.html" class="btn secondary">About NEXORA</a>
+        </div>
+    </div>
+
+    <section>
+        <h2 class="section-title">Featured Projects</h2>
+
+        <p class="section-description">
+            Ideas that inspire innovation and development.
+        </p>
+
+        <div class="projects">
+
+            <div class="project-card">
+                <div class="project-icon">🏗️</div>
+                <h3>Modern Construction</h3>
+                <p>
+                    Exploring modern building methods,
+                    sustainable materials and innovative
+                    construction technologies.
+                </p>
+                <div class="project-type">ENGINEERING</div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-icon">🏠</div>
+                <h3>Affordable Housing</h3>
+                <p>
+                    Developing ideas for affordable,
+                    durable and practical housing solutions
+                    for growing communities.
+                </p>
+                <div class="project-type">ARCHITECTURE</div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-icon">💻</div>
+                <h3>Digital Platforms</h3>
+                <p>
+                    Exploring digital platforms that
+                    connect people, services and
+                    opportunities.
+                </p>
+                <div class="project-type">TECHNOLOGY</div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-icon">🌱</div>
+                <h3>Green Development</h3>
+                <p>
+                    Discovering environmentally responsible
+                    approaches to infrastructure and
+                    sustainable development.
+                </p>
+                <div class="project-type">SUSTAINABILITY</div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-icon">🤖</div>
+                <h3>Smart Technology</h3>
+                <p>
+                    Exploring intelligent systems and
+                    technologies that can improve
+                    everyday life.
+                </p>
+                <div class="project-type">INNOVATION</div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-icon">🚀</div>
+                <h3>Future Concepts</h3>
+                <p>
+                    Imagining new possibilities through
+                    creative thinking, research and
+                    experimental ideas.
+                </p>
+                <div class="project-type">FUTURE DEVELOPMENT</div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="vision">
+        <h2 class="section-title">Ideas Become <span>Reality</span></h2>
+
+        <p>
+            Every successful project begins with a vision.
+            At NEXORA, we believe that creativity,
+            knowledge and determination can transform
+            ambitious ideas into meaningful solutions.
+        </p>
+
+        <div class="buttons">
+            <a href="about.html" class="btn">Discover Our Vision</a>
+            <a href="services.html" class="btn secondary">Our Services</a>
+        </div>
+    </section>
+
+    <section>
+        <h2 class="section-title">Continue Exploring</h2>
+
+        <p class="section-description">
+            Choose another NEXORA destination.
+        </p>
+
+        <div class="buttons">
+            <a href="index.html" class="btn">Home</a>
+            <a href="about.html" class="btn">About</a>
+            <a href="services.html" class="btn">Services</a>
+            <a href="projects.html" class="btn secondary">Projects</a>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 NEXORA. All Rights Reserved.</p>
+    <p>Building Ideas. Creating Tomorrow.</p>
+</footer>
+
+</body>
+</html>

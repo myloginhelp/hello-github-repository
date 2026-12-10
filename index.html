@@ -1,0 +1,455 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>NEXORA | Building Tomorrow</title>
+
+<style>
+
+/* GENERAL DESIGN */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #08111f;
+    color: white;
+}
+
+/* ANIMATIONS */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero-content {
+    animation: fadeIn 1.2s ease-out;
+}
+
+.card {
+    animation: fadeIn 1.5s ease-out;
+}
+
+/* NAVIGATION */
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: #0c192b;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    color: #38bdf8;
+    letter-spacing: 2px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 22px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 570px;
+    display: flex;
+    align-items: center;
+    padding: 80px 10%;
+    background:
+        radial-gradient(circle at 80% 30%, #164e78, transparent 40%),
+        linear-gradient(120deg, #08111f, #102b46);
+    background-size: 200% 200%;
+    animation: backgroundMove 10s ease infinite alternate;
+}
+
+@keyframes backgroundMove {
+    from { background-position: 0% 50%; }
+    to { background-position: 100% 50%; }
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.tag {
+    color: #38bdf8;
+    letter-spacing: 3px;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: 58px;
+    line-height: 1.15;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: #38bdf8;
+    text-shadow: 0 0 20px rgba(56, 189, 248, 0.5);
+}
+
+.hero p {
+    color: #b7c7d9;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+/* BUTTONS */
+
+.btn {
+    display: inline-block;
+    background: #0ea5e9;
+    color: white;
+    text-decoration: none;
+    padding: 15px 25px;
+    border-radius: 7px;
+    font-weight: bold;
+    box-shadow: 0 0 10px rgba(56, 189, 248, 0.2);
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #0284c7;
+    box-shadow: 0 0 25px rgba(56, 189, 248, 0.7);
+    transform: translateY(-4px);
+}
+
+/* SECTIONS */
+
+section {
+    padding: 85px 10%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.section-description {
+    text-align: center;
+    color: #9caec3;
+    margin-bottom: 50px;
+}
+
+/* CARDS */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: #112238;
+    padding: 35px 25px;
+    border: 1px solid #223c58;
+    border-radius: 12px;
+    transition: 0.4s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #38bdf8;
+    box-shadow: 0 10px 30px rgba(14, 165, 233, 0.2);
+}
+
+.card .icon {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.card h3 {
+    margin-bottom: 15px;
+    color: #38bdf8;
+}
+
+.card p {
+    color: #a9b8c9;
+    line-height: 1.7;
+}
+
+.card a {
+    display: inline-block;
+    margin-top: 20px;
+    color: #38bdf8;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.card a:hover {
+    color: white;
+}
+
+/* ABOUT */
+
+.about {
+    background: #0d1b2d;
+    text-align: center;
+}
+
+.about p {
+    max-width: 750px;
+    margin: auto;
+    color: #b7c7d9;
+    line-height: 1.9;
+}
+
+/* CONTACT */
+
+.contact {
+    text-align: center;
+    background: #102b46;
+}
+
+.contact p {
+    color: #c1d3e6;
+    margin: 20px 0 30px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #050c16;
+    text-align: center;
+    padding: 30px;
+    color: #8294a9;
+    font-size: 13px;
+    line-height: 2;
+}
+
+/* MOBILE DESIGN */
+
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav div:last-child {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    .hero {
+        padding: 70px 7%;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    section {
+        padding: 65px 7%;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<nav>
+
+    <div class="logo">NEXORA.</div>
+
+    <div>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+    </div>
+
+</nav>
+
+<!-- HERO SECTION -->
+
+<div class="hero">
+
+    <div class="hero-content">
+
+        <div class="tag">
+            INNOVATION STARTS HERE
+        </div>
+
+        <h1>
+            Building Ideas.
+            <span>Creating Tomorrow.</span>
+        </h1>
+
+        <p>
+            Discover new possibilities through
+            engineering, technology and creative
+            thinking. The future begins with ideas.
+        </p>
+
+        <a href="services.html" class="btn">
+            Explore Our Vision →
+        </a>
+
+    </div>
+
+</div>
+
+<!-- EXPLORE SECTION -->
+
+<section id="services">
+
+    <h2 class="section-title">
+        Explore Our World
+    </h2>
+
+    <p class="section-description">
+        Ideas and opportunities for a better future.
+    </p>
+
+    <div class="cards">
+
+        <div class="card">
+
+            <div class="icon">🏗️</div>
+
+            <h3>Engineering</h3>
+
+            <p>
+                Discover innovative engineering
+                concepts and creative solutions.
+            </p>
+
+            <a href="projects.html">Discover Projects →</a>
+
+        </div>
+
+        <div class="card">
+
+            <div class="icon">💡</div>
+
+            <h3>Innovation</h3>
+
+            <p>
+                Transform creative ideas into
+                meaningful opportunities.
+            </p>
+
+            <a href="innovation.html">Explore Innovation →</a>
+
+        </div>
+
+        <div class="card">
+
+            <div class="icon">🌍</div>
+
+            <h3>Technology</h3>
+
+            <p>
+                Explore technology that connects
+                people and creates new possibilities.
+            </p>
+
+            <a href="technology.html">Discover Technology →</a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ABOUT SECTION -->
+
+<section class="about">
+
+    <h2 class="section-title">
+        Who We Are
+    </h2>
+
+    <p>
+        We believe that every great achievement
+        begins with an idea. Our mission is to
+        explore possibilities, encourage creativity
+        and develop solutions that make a difference.
+    </p>
+
+    <br><br>
+
+    <a href="about.html" class="btn">
+        Learn More About Us →
+    </a>
+
+</section>
+
+<!-- CONTACT SECTION -->
+
+<section class="contact">
+
+    <h2 class="section-title">
+        Be Part of the Future
+    </h2>
+
+    <p>
+        Every great journey starts with one step.
+        Let's build something meaningful.
+    </p>
+
+    <a href="contact.html" class="btn">
+        Contact Us →
+    </a>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p>© 2026 NEXORA. All Rights Reserved.</p>
+
+    <p>Building Ideas. Creating Tomorrow.</p>
+
+</footer>
+
+</body>
+</html>

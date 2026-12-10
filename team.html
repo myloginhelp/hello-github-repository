@@ -1,0 +1,420 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NEXORA | Our Team</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #08111f;
+    color: white;
+    line-height: 1.6;
+}
+
+header {
+    background: #0c192b;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    color: #38bdf8;
+    font-size: 27px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 12px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+.hero {
+    min-height: 430px;
+    padding: 100px 8%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background:
+    linear-gradient(90deg, rgba(3,10,20,.94), rgba(3,10,20,.45)),
+    url("https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1800&q=85");
+    background-size: cover;
+    background-position: center;
+}
+
+.hero h1 {
+    font-size: 48px;
+    max-width: 700px;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: #38bdf8;
+}
+
+.hero p {
+    max-width: 600px;
+    color: #dbeafe;
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #0ea5e9;
+    color: white;
+    padding: 12px 23px;
+    text-decoration: none;
+    border-radius: 6px;
+    margin: 5px;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: #0284c7;
+    transform: translateY(-3px);
+}
+
+section {
+    padding: 75px 8%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-title h2 {
+    color: #38bdf8;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.section-title p {
+    color: #94a3b8;
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+}
+
+.team-card {
+    background: #0c192b;
+    border: 1px solid #1e3a56;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: center;
+    transition: .35s;
+}
+
+.team-card:hover {
+    transform: translateY(-8px);
+    border-color: #38bdf8;
+    box-shadow: 0 12px 30px rgba(0,0,0,.35);
+}
+
+.team-card img {
+    width: 100%;
+    height: 270px;
+    object-fit: cover;
+    display: block;
+    transition: .4s;
+}
+
+.team-card:hover img {
+    transform: scale(1.04);
+}
+
+.team-info {
+    padding: 22px;
+}
+
+.team-info h3 {
+    color: #38bdf8;
+    margin-bottom: 5px;
+}
+
+.team-info .role {
+    color: #94a3b8;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.team-info p {
+    color: #cbd5e1;
+    font-size: 14px;
+}
+
+.values {
+    background: #0c192b;
+    border-top: 1px solid #1e3a56;
+    border-bottom: 1px solid #1e3a56;
+}
+
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+}
+
+.value-card {
+    padding: 25px;
+    border: 1px solid #29445e;
+    border-radius: 10px;
+}
+
+.value-card h3 {
+    color: #38bdf8;
+    margin-bottom: 10px;
+}
+
+.value-card p {
+    color: #cbd5e1;
+}
+
+.explore {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.explore-card {
+    background: #0c192b;
+    padding: 25px;
+    border: 1px solid #1e3a56;
+    border-radius: 10px;
+}
+
+.explore-card h3 {
+    color: #38bdf8;
+    margin-bottom: 10px;
+}
+
+.explore-card p {
+    color: #cbd5e1;
+    margin-bottom: 15px;
+}
+
+footer {
+    background: #050b14;
+    text-align: center;
+    padding: 25px;
+    color: #94a3b8;
+}
+
+@media(max-width: 650px) {
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 6px;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">NEXORA.</div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="projects.html">Projects</a>
+        <a href="technology.html">Technology</a>
+        <a href="innovation.html">Innovation</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+        <a href="team.html">Team</a>
+    </nav>
+</header>
+
+<div class="hero">
+
+    <h1>Meet The People Behind <span>NEXORA.</span></h1>
+
+    <p>
+        Great ideas become reality when talented people
+        work together. Our vision is powered by creativity,
+        engineering, technology, and collaboration.
+    </p>
+
+    <div>
+        <a href="#team" class="btn">Meet Our Team</a>
+        <a href="contact.html" class="btn">Work With Us</a>
+    </div>
+
+</div>
+
+<section id="team">
+
+    <div class="section-title">
+        <h2>Our Team</h2>
+        <p>A concept team representing the different roles behind NEXORA.</p>
+    </div>
+
+    <div class="team-grid">
+
+        <div class="team-card">
+            <img
+            src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=700&q=85"
+            alt="Professional business portrait">
+
+            <div class="team-info">
+                <h3>Executive Leadership</h3>
+                <div class="role">Vision & Strategy</div>
+                <p>Guiding the company's direction, goals, and development.</p>
+            </div>
+        </div>
+
+        <div class="team-card">
+            <img
+            src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=700&q=85"
+            alt="Engineering professional">
+
+            <div class="team-info">
+                <h3>Engineering Team</h3>
+                <div class="role">Design & Construction</div>
+                <p>Developing practical engineering and construction solutions.</p>
+            </div>
+        </div>
+
+        <div class="team-card">
+            <img
+            src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=700&q=85"
+            alt="Professional woman">
+
+            <div class="team-info">
+                <h3>Creative Team</h3>
+                <div class="role">Design & Innovation</div>
+                <p>Turning creative ideas into meaningful visual experiences.</p>
+            </div>
+        </div>
+
+        <div class="team-card">
+            <img
+            src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=700&q=85"
+            alt="Technology team collaborating">
+
+            <div class="team-info">
+                <h3>Technology Team</h3>
+                <div class="role">Digital Development</div>
+                <p>Building digital platforms and exploring modern technologies.</p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="values">
+
+    <div class="section-title">
+        <h2>What Makes Us Different</h2>
+        <p>The principles that guide our teamwork.</p>
+    </div>
+
+    <div class="values-grid">
+
+        <div class="value-card">
+            <h3>Collaboration</h3>
+            <p>We believe that teamwork creates stronger solutions.</p>
+        </div>
+
+        <div class="value-card">
+            <h3>Creativity</h3>
+            <p>We welcome fresh ideas and new ways of thinking.</p>
+        </div>
+
+        <div class="value-card">
+            <h3>Excellence</h3>
+            <p>We aim for quality, responsibility, and continuous improvement.</p>
+        </div>
+
+        <div class="value-card">
+            <h3>Innovation</h3>
+            <p>We explore opportunities to make tomorrow better.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section>
+
+    <div class="section-title">
+        <h2>Explore NEXORA</h2>
+        <p>Continue discovering our company.</p>
+    </div>
+
+    <div class="explore">
+
+        <div class="explore-card">
+            <h3>Our Vision</h3>
+            <p>Learn about our mission and purpose.</p>
+            <a href="about.html" class="btn">Discover</a>
+        </div>
+
+        <div class="explore-card">
+            <h3>Our Projects</h3>
+            <p>Explore our engineering and technology ideas.</p>
+            <a href="projects.html" class="btn">View Projects</a>
+        </div>
+
+        <div class="explore-card">
+            <h3>Our Gallery</h3>
+            <p>See our visual inspiration and concepts.</p>
+            <a href="gallery.html" class="btn">View Gallery</a>
+        </div>
+
+        <div class="explore-card">
+            <h3>Contact Us</h3>
+            <p>Connect with NEXORA and share your ideas.</p>
+            <a href="contact.html" class="btn">Contact Us</a>
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 NEXORA. All Rights Reserved.</p>
+    <p>Building Tomorrow Through Innovation.</p>
+</footer>
+
+</body>
+</html>

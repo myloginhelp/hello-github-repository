@@ -1,0 +1,312 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NEXORA | Innovation</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #08111f;
+    color: white;
+    line-height: 1.6;
+}
+
+header {
+    background: #0c192b;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    color: #38bdf8;
+    font-size: 27px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+.hero {
+    min-height: 430px;
+    padding: 100px 8%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: linear-gradient(120deg, #08111f, #16415d);
+}
+
+.hero h1 {
+    font-size: 48px;
+    max-width: 750px;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #38bdf8;
+}
+
+.hero p {
+    max-width: 650px;
+    color: #cbd5e1;
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #0ea5e9;
+    color: white;
+    padding: 12px 23px;
+    text-decoration: none;
+    border-radius: 6px;
+    margin: 5px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #0284c7;
+    transform: translateY(-3px);
+}
+
+section {
+    padding: 75px 8%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-title h2 {
+    color: #38bdf8;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.section-title p {
+    color: #94a3b8;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 22px;
+}
+
+.card {
+    background: #0c192b;
+    border: 1px solid #1e3a56;
+    padding: 30px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    border-color: #38bdf8;
+}
+
+.card h3 {
+    color: #38bdf8;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #cbd5e1;
+}
+
+.highlight {
+    background: #0c192b;
+    text-align: center;
+    border-top: 1px solid #1e3a56;
+    border-bottom: 1px solid #1e3a56;
+}
+
+.highlight h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.highlight p {
+    max-width: 700px;
+    margin: auto;
+    color: #cbd5e1;
+}
+
+footer {
+    background: #050b14;
+    text-align: center;
+    padding: 25px;
+    color: #94a3b8;
+}
+
+@media (max-width: 650px) {
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 6px;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">NEXORA.</div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="projects.html">Projects</a>
+        <a href="technology.html">Technology</a>
+        <a href="innovation.html">Innovation</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <h1>Think Beyond. <span>Create the Future.</span></h1>
+
+    <p>
+        Innovation begins when imagination meets action.
+        At NEXORA, we explore creative ideas and transform
+        them into practical solutions for tomorrow.
+    </p>
+
+    <div>
+        <a href="projects.html" class="btn">Explore Projects</a>
+        <a href="technology.html" class="btn">Discover Technology</a>
+    </div>
+</div>
+
+<section>
+    <div class="section-title">
+        <h2>Our Innovation Pillars</h2>
+        <p>Four important areas that inspire progress.</p>
+    </div>
+
+    <div class="grid">
+        <div class="card">
+            <h3>01. Creative Thinking</h3>
+            <p>
+                Developing original ideas and finding new ways
+                to solve everyday challenges.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>02. Smart Solutions</h3>
+            <p>
+                Combining knowledge and technology to make
+                systems more efficient and reliable.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>03. Sustainable Ideas</h3>
+            <p>
+                Creating solutions that protect resources
+                and support future generations.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>04. Collaboration</h3>
+            <p>
+                Bringing people and different skills together
+                to turn ideas into successful projects.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section class="highlight">
+    <h2>From Imagination to Reality</h2>
+
+    <p>
+        Every great development begins with a question:
+        What if we could make it better?
+        NEXORA believes that curiosity, creativity,
+        and determination can turn possibilities into reality.
+    </p>
+
+    <div style="margin-top: 25px;">
+        <a href="about.html" class="btn">Our Vision</a>
+        <a href="services.html" class="btn">Our Services</a>
+    </div>
+</section>
+
+<section>
+    <div class="section-title">
+        <h2>Explore More</h2>
+        <p>Continue your journey through NEXORA.</p>
+    </div>
+
+    <div class="grid">
+        <div class="card">
+            <h3>Technology</h3>
+            <p>Discover modern technologies and digital solutions.</p>
+            <a href="technology.html" class="btn">Explore</a>
+        </div>
+
+        <div class="card">
+            <h3>Projects</h3>
+            <p>See the ideas and developments we are exploring.</p>
+            <a href="projects.html" class="btn">View Projects</a>
+        </div>
+
+        <div class="card">
+            <h3>Services</h3>
+            <p>Discover the solutions offered by NEXORA.</p>
+            <a href="services.html" class="btn">View Services</a>
+        </div>
+
+        <div class="card">
+            <h3>Home</h3>
+            <p>Return to the main website page.</p>
+            <a href="index.html" class="btn">Go Home</a>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 NEXORA. All Rights Reserved.</p>
+    <p>Building Tomorrow Through Innovation.</p>
+</footer>
+
+</body>
+</html>

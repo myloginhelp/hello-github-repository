@@ -1,0 +1,400 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>NEXORA | Gallery</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #08111f;
+    color: white;
+    line-height: 1.6;
+}
+
+header {
+    background: #0c192b;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    color: #38bdf8;
+    font-size: 27px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 13px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+.hero {
+    min-height: 450px;
+    padding: 100px 8%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background:
+    linear-gradient(90deg, rgba(3,10,20,.95), rgba(3,10,20,.35)),
+    url("https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1800&q=85");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.hero h1 {
+    font-size: 50px;
+    max-width: 700px;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: #38bdf8;
+}
+
+.hero p {
+    max-width: 600px;
+    color: #dbeafe;
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #0ea5e9;
+    color: white;
+    padding: 12px 24px;
+    text-decoration: none;
+    border-radius: 6px;
+    margin: 5px;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: #0284c7;
+    transform: translateY(-3px);
+}
+
+section {
+    padding: 75px 8%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-title h2 {
+    color: #38bdf8;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.section-title p {
+    color: #94a3b8;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 22px;
+}
+
+.gallery-card {
+    background: #0c192b;
+    border: 1px solid #1e3a56;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: .35s;
+}
+
+.gallery-card:hover {
+    transform: translateY(-8px);
+    border-color: #38bdf8;
+    box-shadow: 0 12px 30px rgba(0,0,0,.35);
+}
+
+.gallery-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+    transition: transform .5s;
+}
+
+.gallery-card:hover img {
+    transform: scale(1.06);
+}
+
+.gallery-info {
+    padding: 20px;
+}
+
+.gallery-info h3 {
+    color: #38bdf8;
+    margin-bottom: 8px;
+}
+
+.gallery-info p {
+    color: #cbd5e1;
+    font-size: 14px;
+}
+
+.feature {
+    background: #0c192b;
+    text-align: center;
+    border-top: 1px solid #1e3a56;
+    border-bottom: 1px solid #1e3a56;
+}
+
+.feature h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.feature p {
+    color: #cbd5e1;
+    max-width: 700px;
+    margin: auto;
+}
+
+.explore {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.explore-card {
+    background: #0c192b;
+    border: 1px solid #1e3a56;
+    border-radius: 10px;
+    padding: 25px;
+}
+
+.explore-card h3 {
+    color: #38bdf8;
+    margin-bottom: 10px;
+}
+
+.explore-card p {
+    color: #cbd5e1;
+    margin-bottom: 12px;
+}
+
+footer {
+    background: #050b14;
+    text-align: center;
+    padding: 25px;
+    color: #94a3b8;
+}
+
+@media(max-width: 650px) {
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 6px;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">NEXORA.</div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="projects.html">Projects</a>
+        <a href="technology.html">Technology</a>
+        <a href="innovation.html">Innovation</a>
+        <a href="gallery.html">Gallery</a>
+    </nav>
+</header>
+
+<div class="hero">
+
+    <h1>Ideas Become <span>Visual Reality.</span></h1>
+
+    <p>
+        Explore a collection of architectural concepts,
+        modern engineering, construction, and futuristic
+        developments that inspire tomorrow.
+    </p>
+
+    <div>
+        <a href="#gallery" class="btn">Explore Gallery</a>
+        <a href="projects.html" class="btn">Our Projects</a>
+    </div>
+
+</div>
+
+<section id="gallery">
+
+    <div class="section-title">
+        <h2>Our Visual Collection</h2>
+        <p>Exploring creativity, engineering, and modern design.</p>
+    </div>
+
+    <div class="gallery">
+
+        <div class="gallery-card">
+            <img
+            src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=85"
+            alt="Modern skyscrapers">
+            <div class="gallery-info">
+                <h3>Modern Architecture</h3>
+                <p>Contemporary buildings and impressive architectural design.</p>
+            </div>
+        </div>
+
+        <div class="gallery-card">
+            <img
+            src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=900&q=85"
+            alt="Construction site">
+            <div class="gallery-info">
+                <h3>Construction Engineering</h3>
+                <p>Engineering work that transforms ideas into structures.</p>
+            </div>
+        </div>
+
+        <div class="gallery-card">
+            <img
+            src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=900&q=85"
+            alt="Modern white building">
+            <div class="gallery-info">
+                <h3>Creative Structures</h3>
+                <p>Unique forms and creative architectural solutions.</p>
+            </div>
+        </div>
+
+        <div class="gallery-card">
+            <img
+            src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=900&q=85"
+            alt="Architectural building design">
+            <div class="gallery-info">
+                <h3>Urban Development</h3>
+                <p>Designing spaces that support modern communities.</p>
+            </div>
+        </div>
+
+        <div class="gallery-card">
+            <img
+            src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=900&q=85"
+            alt="Contemporary architecture">
+            <div class="gallery-info">
+                <h3>Future Design</h3>
+                <p>Exploring bold architectural ideas and possibilities.</p>
+            </div>
+        </div>
+
+        <div class="gallery-card">
+            <img
+            src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=900&q=85"
+            alt="City skyline at night">
+            <div class="gallery-info">
+                <h3>Future Cities</h3>
+                <p>Imagining connected, modern, and intelligent cities.</p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="feature">
+
+    <h2>Building Tomorrow Starts Today</h2>
+
+    <p>
+        Every structure tells a story. Every design begins
+        with an idea. NEXORA brings together creativity,
+        technology, and engineering to explore what is possible.
+    </p>
+
+    <div style="margin-top:25px;">
+        <a href="innovation.html" class="btn">Discover Innovation</a>
+        <a href="technology.html" class="btn">Explore Technology</a>
+    </div>
+
+</section>
+
+<section>
+
+    <div class="section-title">
+        <h2>Continue Exploring</h2>
+        <p>Discover more about NEXORA.</p>
+    </div>
+
+    <div class="explore">
+
+        <div class="explore-card">
+            <h3>About Us</h3>
+            <p>Discover our mission and vision.</p>
+            <a href="about.html" class="btn">Learn More</a>
+        </div>
+
+        <div class="explore-card">
+            <h3>Our Services</h3>
+            <p>Explore our professional solutions.</p>
+            <a href="services.html" class="btn">Our Services</a>
+        </div>
+
+        <div class="explore-card">
+            <h3>Our Projects</h3>
+            <p>See our ideas and project concepts.</p>
+            <a href="projects.html" class="btn">View Projects</a>
+        </div>
+
+        <div class="explore-card">
+            <h3>Home</h3>
+            <p>Return to the NEXORA homepage.</p>
+            <a href="index.html" class="btn">Go Home</a>
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 NEXORA. All Rights Reserved.</p>
+    <p>Building Tomorrow Through Innovation.</p>
+</footer>
+
+</body>
+</html>
